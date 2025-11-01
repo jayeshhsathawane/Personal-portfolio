@@ -1,0 +1,954 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+    <head>
+        <!-- meta data -->
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+        <!--font-family-->
+		<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&amp;subset=devanagari,latin-ext" rel="stylesheet">
+       
+
+
+        <!-- title of site -->
+        <title>Jayesh Portfolio</title>
+		
+        <!-- For favicon png -->
+		{% load static %}
+
+		<link rel="shortcut icon" type="image/icon" href="{% static 'assets/logo/favicon.png' %}" />
+		
+		<!--font-awesome.min.css-->
+		<link rel="stylesheet" href="{% static 'assets/css/font-awesome.min.css' %}">
+		
+		<!--flat icon css-->
+		<link rel="stylesheet" href="{% static 'assets/css/flaticon.css' %}">
+		
+		<!--animate.css-->
+		<link rel="stylesheet" href="{% static 'assets/css/animate.css' %}">
+		
+		<!--owl.carousel.css-->
+		<link rel="stylesheet" href="{% static 'assets/css/owl.carousel.min.css' %}">
+		<link rel="stylesheet" href="{% static 'assets/css/owl.theme.default.min.css' %}">
+		
+		<!--bootstrap.min.css-->
+		<link rel="stylesheet" href="{% static 'assets/css/bootstrap.min.css' %}">
+		
+		<!-- bootsnav -->
+		<link rel="stylesheet" href="{% static 'assets/css/bootsnav.css' %}">	
+		
+		<!--style.css-->
+		<link rel="stylesheet" href="{% static 'assets/css/style.css' %}">
+		
+		<!--responsive.css-->
+		<link rel="stylesheet" href="{% static 'assets/css/responsive.css' %}" >
+        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+		
+        
+		<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> <!-- SweetAlert CDN -->
+		
+		{% comment %} <!-- Font Awesome CDN -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> {% endcomment %}
+		<!-- Font Awesome 6 -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+		<!-- Add Devicons for developer logos -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.14.0/devicon.min.css">
+		
+
+    </head>
+	
+	<body>
+		
+		
+		<!-- top-area Start -->
+		<header class="top-area">
+			<div class="header-area">
+				<!-- Start Navigation -->
+				<nav class="navbar navbar-default bootsnav navbar-fixed dark no-background">
+			    {% comment %} <nav class="navbar navbar-default bootsnav navbar-fixed dark no-background" style=" background: linear-gradient(to right, #1e3c72, #2a5298) ;"> {% endcomment %}
+
+			        <div class="container">
+
+			            <!-- Start Header Navigation -->
+			            <div class="navbar-header">
+			                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+			                    <i class="fa fa-bars"></i>
+			                </button>
+			                <a class="navbar-brand" href="index.html">Portfolio</a>
+			            </div><!--/.navbar-header-->
+			            <!-- End Header Navigation --> 
+
+			            <!-- Collect the nav links, forms, and other content for toggling -->
+			            <div class="collapse navbar-collapse menu-ui-design" id="navbar-menu">
+			                <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
+			                <li class=" smooth-menu active"></li>
+								<li class=" smooth-menu"><a href="#about">about</a></li>
+			                    <li class=" smooth-menu"><a href="#education">education</a></li>
+			                    <li class="smooth-menu"><a href="#skills">skills</a></li>
+			                    <li class="smooth-menu"><a href="#experience">experience</a></li>
+			                 	<li class="smooth-menu"><a href="#project">Project</a></li>
+			                     {% comment %} <li class="smooth-menu"><a href="#portfolio">portfolio</a></li>
+			                    <li class="smooth-menu"><a href="#clients">clients</a></li> {% endcomment %}
+			                    <li class="smooth-menu"><a href="#contact">contact</a></li>
+			                </ul><!--/.nav -->
+			            </div><!-- /.navbar-collapse -->
+			        </div><!--/.container-->
+			    </nav><!--/nav-->
+			    <!-- End Navigation -->
+			</div><!--/.header-area-->
+
+		    <div class="clearfix"></div>
+
+		</header><!-- /.top-area-->
+		<!-- top-area End -->
+	
+		<!--welcome-hero start -->
+		<section id="welcome-hero" class="welcome-hero">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12 text-center">
+						<div class="header-text">
+							<h2>hi <span>,</span> i am <br> Jayesh Sathawane <span>.</span>   </h2>
+							<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+							<p><span id="typed-text"></span></p>
+							<script>
+								var typed = new Typed("#typed-text", {
+								  strings: ["Web developer", "Frontend Enthusiast", "Python Framework"],
+								  typeSpeed: 50,
+								  backSpeed: 30,
+								  loop: true
+								});
+							  </script>
+							  <a href="{% static 'assets/download/resume.pdf' %}" download>Download resume</a>
+						</div><!--/.header-text-->
+					</div><!--/.col-->
+				</div><!-- /.row-->
+			</div><!-- /.container-->
+
+		</section><!--/.welcome-hero-->
+		<!--welcome-hero end -->
+
+		<!--about start -->
+		<section id="about" class="about">
+			<div class="section-heading text-center">
+				<h2>about me</h2>
+			</div>
+			<div class="container">
+				<div class="about-content">
+					<div class="row">
+						<div class="col-sm-6">
+							<div class="single-about-txt">
+								<h3 align="justify">
+							I am a passionate and enthusiastic diploma student and pursuing B.Tech in Computer Science and Engineering.
+									Seeking opportunities in web development,With a foundation in HTML, PHP, and Python and Django framework, I am eager to contribute my skills and learn from experienced professionals in the industry</h3>
+								<p align="justify">
+									•Strong problem-solving abilities, attention to detail, and a commitment to delivering high quality work.<br>
+									•Excellent communication and teamwork skills, ensuring effective collaboration with clients and colleagues.<br>
+									•Continuously learning and staying updated with the latest industry trends and technologies.								</p>
+								<div class="row">
+									<div class="col-sm-4">
+										<div class="single-about-add-info">
+											<h3>phone</h3>
+											<p>8379093430</p>
+										</div>
+									</div>
+									<div class="col-sm-4">
+										<div class="single-about-add-info">
+											<h3>E-mail</h3>
+											<p>jayeshrsatthawane123@gmail.com
+										</div>
+									</div>
+									
+								</div>
+							</div>
+						</div>
+
+						<div class="col-sm-offset-1 col-sm-5">
+							<div class="single-about-img">
+								<img src="{% static 'assets/images/about/2.jpg' %}" alt="profile_image">
+
+								<div class="about-list-icon">
+									<ul>
+									  <li><a href="mailto:jayeshrsathawane123@gmail.com"><i class="fas fa-envelope"></i></a></li>
+									  <li><a href="https://x.com/@jayeshsathawane"><i class="fab fa-twitter"></i></a></li>
+									  <li><a href="https://www.linkedin.com/in/jayesh-sathawane-33b099211/"><i class="fab fa-linkedin"></i></a></li>
+									  <li><a href="https://github.com/jayesh2710"><i class="fab fa-github"></i></a></li>
+									  <li><a href="https://www.instagram.com/jayesh_sathawane/"><i class="fab fa-instagram"></i></a></li>
+									</ul>
+								  </div><!-- /.about-list-icon -->
+
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</section><!--/.about-->
+		<!--about end -->
+		
+		<!--education start -->
+		<section id="education" class="education">
+			<div class="section-heading text-center">
+				<h2>Education</h2>
+			</div>
+
+			<div class="container">
+				<div class="education-horizontal-timeline">
+					<div class="row">
+						
+						<div class="col-sm-3">
+							<div class="single-horizontal-timeline">
+								<div class="experience-time">
+									<h2>2016 - 2017</h2>
+									<h3>Secondary<span>of </span> Education</h3>
+								</div><!--/.experience-time-->
+								<div class="timeline-horizontal-border">
+									<i class="fa fa-circle" aria-hidden="true"></i>
+									<span class="single-timeline-horizontal"></span>
+								</div>
+								<div class="timeline">
+									<div class="timeline-content">
+										<h4 class="title">
+											Sharda Vidhyalaya Tumsar
+										</h4>
+										<h5><i> State Board, MH</i></h5>
+										<!-- <p class="description">
+											Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
+										</p> -->
+									</div><!--/.timeline-content-->
+								</div><!--/.timeline-->
+							</div>
+						</div>
+
+						<div class="col-sm-3">
+							<div class="single-horizontal-timeline">
+								<div class="experience-time">
+									<h2>2018 - 2019</h2>
+									<h3>Higher<span>of </span> Secondary</h3>
+								</div><!--/.experience-time-->
+								<div class="timeline-horizontal-border">
+									<i class="fa fa-circle" aria-hidden="true"></i>
+									<span class="single-timeline-horizontal"></span>
+								</div>
+								<div class="timeline">
+									<div class="timeline-content">
+										<h4 class="title">
+											MPL Neharu Highschool Tumsar
+										</h4>
+										<h5><i> State Board, MH</i></h5>
+										<!-- <p class="description">
+											Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
+										</p> -->
+									</div><!--/.timeline-content-->
+								</div><!--/.timeline-->
+							</div>
+						</div>
+
+						<div class="col-sm-3">
+							<div class="single-horizontal-timeline">
+								<div class="experience-time">
+									<h2>2020 - 2023</h2>
+									<h3>Diploma <span>in</span> Computer Tech</h3>
+								</div><!--/.experience-time-->
+								<div class="timeline-horizontal-border">
+									<i class="fa fa-circle" aria-hidden="true"></i>
+									<span class="single-timeline-horizontal"></span>
+								</div>
+								<div class="timeline">
+									<div class="timeline-content">
+										<h4 class="title">
+											Government Polytechnic Sakoli
+										</h4>
+										<h5><i>MSBTE, MH</i></h5>
+										<!-- <p class="description">
+											Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
+										</p> -->
+									</div><!--/.timeline-content-->
+								</div><!--/.timeline-->
+							</div>
+						</div>
+
+						<div class="col-sm-3">
+							<div class="single-horizontal-timeline">
+								<div class="experience-time">
+									<h2>2023 - Present</h2>
+									<h3>Computer <span>Science </span> & Engg.</h3>
+								</div><!--/.experience-time-->
+								<div class="timeline-horizontal-border">
+									<i class="fa fa-circle" aria-hidden="true"></i>
+									<span class="single-timeline-horizontal"></span>
+								</div>
+								<div class="timeline">
+									<div class="timeline-content">
+										<h4 class="title">
+											GH Raisoni University Amravati
+										</h4>
+										<h5><i>GH Raisoni University, MH</i></h5>
+										<!-- <p class="description">
+											Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
+										</p> -->
+									</div><!--/.timeline-content-->
+								</div><!--/.timeline-->
+							</div>
+						</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</section><!--/.education-->
+		<!--education end -->
+
+		<!--skills start -->
+		<section id="skills" class="skills">
+				<div class="skill-content">
+					<div class="section-heading text-center">
+						<h2>skills</h2>
+					</div>
+
+					<div class="container">
+						<div class="row">
+							<div class="col-md-6">
+								<div class="single-skill-content">
+
+									<div class="barWrapper">
+									<i class="fa-solid fa-code" style="color: #6c63ff;"></i> Frontend
+									</span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+												<div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
+													  
+												</div>
+											</div>
+											<h3>90%</h3>	
+										</div>
+
+									</div><!-- /.barWrapper -->
+									<div class="barWrapper">
+										<i class="fa-brands fa-python" style="color: #3776AB;"></i> Python
+									</span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+											   <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="10" aria-valuemax="100" style="">
+												    
+											   </div>
+											</div>
+											<h3>80%</h3>	
+										</div>
+									</div><!-- /.barWrapper -->
+									<div class="barWrapper">
+										<img src="https://static-00.iconduck.com/assets.00/django-icon-1606x2048-lwmw1z73.png" alt="" style="width: 19px; height:19px; margin-right: 5px;">Django
+									</span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+											   <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="10" aria-valuemax="100" style="">
+												   
+											   </div>
+											</div>
+											<h3>70%</h3>	
+										</div>
+									</div><!-- /.barWrapper -->
+									<div class="barWrapper">
+										<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" alt="CodeIgniter" style="width: 20px; margin-right: 5px;">CodeIgniter
+									</span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+											   <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="10" aria-valuemax="100" style="">
+												    
+											   </div>
+											</div>
+											<h3>70%</h3>	
+										</div>
+									</div><!-- /.barWrapper -->
+								</div>
+							</div>
+							<div class="col-md-6">
+								<div class="single-skill-content">
+									<div class="barWrapper">
+										<i class="fa-brands fa-html5" style="color: #e34c26;"></i> HTML 5
+									</span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+												<div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
+												</div>
+											</div>
+											<h3>90%</h3>	
+										</div>
+									</div><!-- /.barWrapper -->
+									<div class="barWrapper">
+										<i class="fa-brands fa-css3-alt" style="color: #264de4;"></i> CSS 
+									</span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+											   <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
+												   
+											   </div>
+											</div>
+											<h3>90%</h3>	
+										</div>
+									</div><!-- /.barWrapper -->
+									
+									<div class="barWrapper">
+										<i class="fa-brands fa-php" style="color: #8892be;"></i> PHP
+   										 </span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+											   <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
+												   
+											   </div>
+											</div>
+											<h3>90%</h3>	
+										</div>
+									</div><!-- /.barWrapper -->
+									<div class="barWrapper">
+										<i class="fas fa-comments"></i> Communication Skills
+									</span>
+										<div class="single-progress-txt">
+											<div class="progress ">
+											   <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
+												    
+											   </div>
+											</div>
+											<h3>90%</h3>	
+										</div>
+									</div><!-- /.barWrapper -->
+								</div>
+							</div>
+						</div><!-- /.row -->
+					</div>	<!-- /.container -->		
+				</div><!-- /.skill-content-->
+
+		</section><!--/.skills-->
+		<!--skills end -->
+
+		<!--experience start -->
+		<section id="experience" class="experience">
+			<div class="section-heading text-center">
+				<h2>experience</h2>
+			</div>
+			<div class="container">
+				<div class="experience-content">
+						<div class="main-timeline">
+							<ul>
+								<li>
+									<div class="single-timeline-box fix">
+										<div class="row">
+											<div class="col-md-5">
+												<div class="experience-time text-right">
+													<h2>June 2022 -August 2022</h2>
+													<h3>PHP intern</h3>
+												</div><!--/.experience-time-->
+											</div><!--/.col-->
+											<div class="col-md-offset-1 col-md-5">
+												<div class="timeline">
+													<div class="timeline-content">
+														<h4 class="title">
+															<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+															veedev software pvt ltd
+														</h4>
+														<h5><i>Tumsar,Mh</i></h5>
+														<p  align="justify" class="description">
+															During my recent internship in web development, I had the incredible opportunity to immerse myself in the world of PHP, a versatile and powerful scripting language. Over the course of this internship, which spanned several months, I embarked on a journey of learning and growth that significantly enhanced my programming skills and expanded my understanding of web development.
+														</p>
+													</div><!--/.timeline-content-->
+												</div><!--/.timeline-->
+											</div><!--/.col-->
+										</div>
+									</div><!--/.single-timeline-box-->
+								</li>
+
+							
+								{% comment %} <li>
+									<div class="single-timeline-box fix">
+										<div class="row">
+											<div class="col-md-offset-1 col-md-5 experience-time-responsive">
+												<div class="experience-time">
+													<h2>
+														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+														2012 - 2013
+													</h2>
+													<h3>UI/UX designer</h3>
+												</div><!--/.experience-time-->
+											</div><!--/.col-->
+											<div class="col-md-5">
+												<div class="timeline">
+													<div class="timeline-content text-right">
+														<h4 class="title">
+															hoplony tech limited
+														</h4>
+														<h5>newyork, USA</h5>
+														<p class="description">
+															Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
+														</p>
+													</div><!--/.timeline-content-->
+												</div><!--/.timeline-->
+											</div><!--/.col-->
+
+											<div class="col-md-offset-1 col-md-5 experience-time-main">
+												<div class="experience-time">
+													<h2>
+														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+														2012 - 2013
+													</h2>
+													<h3>UI/UX designer</h3>
+												</div><!--/.experience-time-->
+											</div><!--/.col-->
+										</div>
+									</div><!--/.single-timeline-box-->
+								</li> {% endcomment %}
+
+							</ul>
+						</div><!--.main-timeline-->
+					</div><!--.experience-content-->
+				</div>
+			</section><!--/.experience-->
+			<!--experience end -->
+
+		
+
+
+		<!--profiles start -->
+		<!-- <section id="profiles" class="profiles">
+			<div class="profiles-details">
+				<div class="section-heading text-center">
+					<h2>profiles</h2>
+				</div>
+				<div class="container">
+					<div class="profiles-content">
+						<div class="row">
+							<div class="col-sm-3">
+								<div class="single-profile">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-themeforest"></i></a>
+										<div class="profile-icon-name">themeforest</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-themeforest"></i></a>
+											<div class="profile-icon-name">themeforest</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-sm-3">
+								<div class="single-profile">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-dribbble"></i></a>
+										<div class="profile-icon-name">dribbble</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-dribbble"></i></a>
+											<div class="profile-icon-name">dribbble</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-sm-3">
+								<div class="single-profile">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-behance-logo"></i></a>
+										<div class="profile-icon-name">behance</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-behance-logo"></i></a>
+											<div class="profile-icon-name">behance</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-sm-3">
+								<div class="single-profile profile-no-border">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-github-logo"></i></a>
+										<div class="profile-icon-name">github</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-github-logo"></i></a>
+											<div class="profile-icon-name">github</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="profile-border"></div>
+						<div class="row">
+							<div class="col-sm-3">
+								<div class="single-profile">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-flickr-website-logo-silhouette"></i></a>
+										<div class="profile-icon-name">flickR</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-flickr-website-logo-silhouette"></i></a>
+											<div class="profile-icon-name">flickR</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-sm-3">
+								<div class="single-profile">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-smug"></i></a>
+										<div class="profile-icon-name">smungMung</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-smug"></i></a>
+											<div class="profile-icon-name">smungMung</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-sm-3">
+								<div class="single-profile">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-squarespace-logo"></i></a>
+										<div class="profile-icon-name">squareSpace</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-squarespace-logo"></i></a>
+											<div class="profile-icon-name">squareSpace</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-sm-3">
+								<div class="single-profile profile-no-border">
+									<div class="profile-txt">
+										<a href=""><i class="flaticon-bitbucket-logotype-camera-lens-in-perspective"></i></a>
+										<div class="profile-icon-name">bitBucket</div>
+									</div>
+									<div class="single-profile-overlay">
+										<div class="profile-txt">
+											<a href=""><i class="flaticon-bitbucket-logotype-camera-lens-in-perspective"></i></a>
+											<div class="profile-icon-name">bitBucket</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</section>/.profiles -->
+		<!--profiles end -->
+
+		<!--portfolio start -->
+		<!-- <section id="portfolio" class="portfolio">
+			<div class="portfolio-details">
+				<div class="section-heading text-center">
+					<h2>portfolio</h2>
+				</div>
+				<div class="container">
+					<div class="portfolio-content">
+						<div class="isotope">
+							<div class="row">
+
+								<div class="col-sm-4">
+									<div class="item">
+										<img src="assets/images/portfolio/p1.jpg" alt="portfolio image"/>
+										<div class="isotope-overlay">
+											<a href="#">
+												ui/ux design
+											</a>
+										</div>
+									</div>
+									<div class="item">
+										<img src="assets/images/portfolio/p2.jpg" alt="portfolio image"/>
+										<div class="isotope-overlay">
+											<a href="#">
+												ui/ux design
+											</a>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-sm-4">
+									<div class="item">
+										<img src="assets/images/portfolio/p3.jpg" alt="portfolio image"/>
+										<div class="isotope-overlay">
+											<a href="#">
+												web design
+											</a>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-sm-4">
+									<div class="item">
+										<img src="assets/images/portfolio/p4.jpg" alt="portfolio image"/>
+										<div class="isotope-overlay">
+											<a href="#">
+												web development
+											</a>
+										</div>							
+									</div>
+									<div class="item">
+										<img src="assets/images/portfolio/p5.jpg" alt="portfolio image"/>
+										<div class="isotope-overlay">
+											<a href="#">
+												web development
+											</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</section> -->
+		<!--portfolio end -->
+
+		<!-- clients start -->
+		<!-- <section id="clients" class="clients">
+			<div class="section-heading text-center">
+				<h2>clients</h2>
+			</div>
+			<div class="clients-area">
+				<div class="container">
+					<div class="owl-carousel owl-theme" id="client">
+						<div class="item">
+							<a href="#">
+								<img src="assets/images/clients/c1.png" alt="brand-image" />
+							</a>
+						</div>
+						<div class="item">
+							<a href="#">
+								<img src="assets/images/clients/c2.png" alt="brand-image" />
+							</a>
+						</div>
+						<div class="item">
+							<a href="#">
+								<img src="assets/images/clients/c3.png" alt="brand-image" />
+							</a>
+						</div>
+						<div class="item">
+							<a href="#">
+								<img src="assets/images/clients/c4.png" alt="brand-image" />
+							</a>
+						</div>
+						<div class="item">
+							<a href="#">
+								<img src="assets/images/clients/c5.png" alt="brand-image" />
+							</a>
+						</div>
+						<div class="item">
+							<a href="#">
+								<img src="assets/images/clients/c6.png" alt="brand-image" />
+							</a>
+						</div>
+						<div class="item">
+							<a href="#">
+								<img src="assets/images/clients/c7.png" alt="brand-image" />
+							</a>
+						</div><
+					</div>
+				</div>
+			</div>
+
+		</section>
+
+		</section> -->
+		<!--clients end -->
+
+		<!--contact start -->
+		<section id="contact" class="contact">
+			<div class="section-heading text-center">
+				<h2>contact me</h2>
+			</div>
+			<div class="container">
+				<div class="contact-content">
+					<div class="row">
+						<div class="col-md-offset-1 col-md-5 col-sm-6">
+							<div class="single-contact-box">
+								<div class="contact-form" style="border: 2px solid #ccc; border-radius: 10px; padding: 20px; background-color:rgb(241, 243, 245);">
+									<form method="POST" action="{% url 'index' %}">
+										{% csrf_token %}
+										<div class="row">
+											<div class="col-sm-6 col-xs-12">
+												<div class="form-group">
+												  <input type="text" class="form-control" id="name" placeholder="Name*" name="name">
+												</div>
+											</div>
+											<div class="col-sm-6 col-xs-12">
+												<div class="form-group">
+													<input type="email" class="form-control" id="email" placeholder="Email*" name="email">
+												</div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-sm-12">
+												<div class="form-group">
+													<input type="text" class="form-control" id="subject" placeholder="Subject" name="subject">
+												</div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-sm-12">
+												<div class="form-group">
+													<textarea class="form-control" rows="8" id="comment" placeholder="Message" name="message"></textarea>
+												</div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-sm-12">
+												<div class="single-contact-btn">
+													<button type="submit" class="contact-btn" role="button">submit</button>
+												</div>
+											</div>
+										</div>
+									</form>
+									<!-- Optional success message -->
+									{% if success %}
+										<p class="text-success">Your message has been sent successfully!</p>
+									{% endif %}
+								</div><!--/.contact-form-->
+							</div><!--/.single-contact-box-->
+						</div><!--/.col-->
+
+						<div class="col-md-offset-1 col-md-5 col-sm-6">
+							<div class="single-contact-box">
+								<div class="contact-adress">
+									<div class="contact-add-head">
+										<h3>Jayesh Sathawane</h3>
+										<p>Web developer</p>
+									</div>
+									<div class="contact-add-info">
+										<div class="single-contact-add-info">
+											<h3>phone</h3>
+											<p>
+												<a href="tel:8379093430" style="text-decoration: none; color: inherit;">
+													<i class="fa fa-phone"></i> 8379093430
+
+												</a>
+											</p>
+										</div>
+										<div class="single-contact-add-info">
+											<h3>email</h3>
+											<p>
+												<a href="mailto:jayeshrsathawane123@gmail.com" style="text-decoration: none; color: inherit;">
+													✉️ jayeshrsathawane123@gmail.com
+												</a>
+											</p>
+										</div>
+										<!-- <div class="single-contact-add-info">
+											<h3>website</h3>
+											<p>www.brownsine.com</p>
+										</div> -->
+									</div>
+								</div><!--/.contact-adress-->
+							
+								<div class="map-container">
+									<!-- Google Maps Embed -->
+									<iframe 
+										src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3722.1833949043175!2d79.00091537471641!3d21.10525338514794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4954f412ca411%3A0x4fd4cb2d05b49c7d!2sG.%20H.%20Raisoni%20College%20of%20Engineering!5e0!3m2!1sen!2sus!4v1744978101350!5m2!1sen!2sus" 
+										width="110%" 
+										height="200px" 
+										style="border: 1px solid #7c7272;" 
+										allowfullscreen="" 
+										loading="lazy" 
+										referrerpolicy="no-referrer-when-downgrade">
+									</iframe>
+								
+								</div>
+							</div><!--/.single-contact-box-->
+						</div><!--/.col-->
+					</div><!--/.row-->
+				</div><!--/.contact-content-->
+			</div><!--/.container-->
+
+		</section><!--/.contact-->
+		<!--contact end -->
+
+		<!--footer-copyright start-->
+		<footer id="footer-copyright" class="footer-copyright">
+			<div class="container">
+				<div class="hm-footer-copyright text-center">
+					<p>
+						&copy; copyright &copy; design and developed by <a href="https://github.com/jayesh2710">jayesh</a>
+					</p><!--/p-->
+				</div><!--/.text-center-->
+			</div><!--/.container-->
+
+			<div id="scroll-Top">
+				<div class="return-to-top">
+					<i class="fa fa-angle-up " id="scroll-top" ></i>
+				</div>
+				
+			</div><!--/.scroll-Top-->
+			
+        </footer><!--/.footer-copyright-->
+		<!--footer-copyright end-->
+		
+		<!-- Include all js compiled plugins (below), or include individual files as needed -->
+
+		<script src="{% static 'assets/js/jquery.js' %}"></script>
+
+<!--modernizr.min.js (CDN)-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+
+<!--bootstrap.min.js-->
+<script src="{% static 'assets/js/bootstrap.min.js' %}"></script>
+
+<!-- bootsnav js -->
+<script src="{% static 'assets/js/bootsnav.js' %}"></script>
+
+<!-- jquery.sticky.js -->
+<script src="{% static 'assets/js/jquery.sticky.js' %}"></script>
+
+<!-- for progress bar start -->
+<!-- progressbar js -->
+<script src="{% static 'assets/js/progressbar.js' %}"></script>
+
+<!-- appear js -->
+<script src="{% static 'assets/js/jquery.appear.js' %}"></script>
+<!-- for progress bar end -->
+
+<!--owl.carousel.js-->
+<script src="{% static 'assets/js/owl.carousel.min.js' %}"></script>
+
+<!--jquery easing (CDN)-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+
+<!--Custom JS-->
+<script src="{% static 'assets/js/custom.js' %}"></script>
+
+   <!--alert msg when you submit form-->     
+{% if success %}
+<script>
+	Swal.fire({
+		icon: 'success',
+		title: 'Message Sent!',
+		text: 'Your message has been sent successfully!',
+		timer: 5000,  // Popup will stay for 5 seconds
+		showConfirmButton: false  // No confirm button, just the message
+	});
+</script>
+{% endif %}
+
+<!--if form are empty-->
+{% if error %}
+<script>
+	alert("{{ error }}");  <!-- Display error message in a simple alert box -->
+</script>
+{% endif %}
+
+    </body>
+	
+</html>
